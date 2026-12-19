@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rdbms-metabase-maintenance
-description: Maintain SigmaOS-rdbms-metabase (system): SigmaOS RDBMS — Metabase BI on relational data
+description: "Maintain SigmaOS-rdbms-metabase (system): SigmaOS RDBMS — Metabase BI on relational data"
 ---
 
 # SigmaOS-rdbms-metabase Maintenance & Parity Skill
