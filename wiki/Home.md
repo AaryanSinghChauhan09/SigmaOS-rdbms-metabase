@@ -4,7 +4,7 @@ SigmaOS RDBMS — Metabase BI on relational data
 
 ## Overview
 
-`SigmaOS-rdbms-metabase` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-rdbms-metabase` — SigmaOS RDBMS — Metabase BI on relational data. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 
